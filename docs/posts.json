@@ -14,16 +14,6 @@
     ]
   },
   {
-    "slug": "why-ai-projects-fail-and-how-to-avoid-it",
-    "title": "Why AI projects fail (and how to avoid it)",
-    "meta_description": "Why AI projects fail (and how to avoid it)",
-    "date": "2026-11-28",
-    "segment": "buyer",
-    "labels": [
-      "buyer"
-    ]
-  },
-  {
     "slug": "how-to-choose-an-ai-agency-for-your-business",
     "title": "How to Choose an AI Agency for Your Business",
     "meta_description": "How to choose an AI agency is crucial for businesses looking to leverage AI technology. Finding the right partner can mean the difference between accelerated growth and costly missteps.",
@@ -131,6 +121,21 @@
       "AI agencies",
       "freelancers",
       "provider"
+    ]
+  },
+  {
+    "slug": "why-ai-projects-fail-and-how-to-avoid-it",
+    "title": "Why AI Projects Fail\u2014and How to Avoid It",
+    "meta_description": "Why AI projects fail often comes down to unclear goals, poor data, or a mismatch between the solution and the business need. Learn how to reduce risk and hire the right AI expertise.",
+    "date": "2026-12-12",
+    "segment": "buyer",
+    "labels": [
+      "AI projects",
+      "AI implementation",
+      "AI consulting",
+      "Business automation",
+      "AI providers",
+      "buyer"
     ]
   }
 ]
