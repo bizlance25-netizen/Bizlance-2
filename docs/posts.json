@@ -14,21 +14,6 @@
     ]
   },
   {
-    "slug": "how-to-choose-an-ai-agency-for-your-business",
-    "title": "How to Choose an AI Agency for Your Business",
-    "meta_description": "How to choose an AI agency is crucial for businesses looking to leverage AI technology. Finding the right partner can mean the difference between accelerated growth and costly missteps.",
-    "date": "2026-11-30",
-    "segment": "buyer",
-    "labels": [
-      "AI agency",
-      "AI consulting",
-      "business AI",
-      "AI services",
-      "choose AI agency",
-      "buyer"
-    ]
-  },
-  {
     "slug": "how-to-evaluate-an-ai-provider-before-you-hire-one",
     "title": "How to evaluate an AI provider before you hire one",
     "meta_description": "How to evaluate an AI provider before you hire one",
@@ -150,6 +135,20 @@
       "Client acquisition",
       "AI services",
       "provider"
+    ]
+  },
+  {
+    "slug": "how-to-choose-an-ai-agency-for-your-business",
+    "title": "How to Choose an AI Agency for Your Business",
+    "meta_description": "Learn how to choose an AI agency that fits your business goals, budget, and technical needs. Use these practical questions to compare providers and reduce hiring risk.",
+    "date": "2026-12-14",
+    "segment": "buyer",
+    "labels": [
+      "AI agency",
+      "AI services",
+      "AI consulting",
+      "AI project planning",
+      "buyer"
     ]
   }
 ]
