@@ -123,21 +123,6 @@
     ]
   },
   {
-    "slug": "how-to-win-ai-clients-without-cutting-prices",
-    "title": "How to Win AI Clients Without Cutting Prices",
-    "meta_description": "Learn how to get AI clients by sharpening your positioning, showing proof of results, and making your offer easier to buy\u2014without competing on price.",
-    "date": "2026-12-17",
-    "segment": "provider",
-    "labels": [
-      "AI clients",
-      "AI services",
-      "client acquisition",
-      "AI agencies",
-      "freelancers",
-      "provider"
-    ]
-  },
-  {
     "slug": "how-to-write-an-ai-case-study-that-converts",
     "title": "How to Write an AI Case Study That Converts",
     "meta_description": "An AI case study can turn proven results into new client inquiries. Learn how to choose a strong project, show measurable impact, and write a case study that builds trust.",
@@ -148,6 +133,21 @@
       "AI marketing",
       "Client acquisition",
       "AI services",
+      "provider"
+    ]
+  },
+  {
+    "slug": "how-to-win-ai-clients-without-cutting-prices",
+    "title": "How to Win AI Clients Without Cutting Prices",
+    "meta_description": "Learn how to get AI clients by sharpening your positioning, showing proof of results, and making your offer easier to buy\u2014without competing on price.",
+    "date": "2026-12-23",
+    "segment": "provider",
+    "labels": [
+      "AI clients",
+      "AI services",
+      "client acquisition",
+      "AI agencies",
+      "freelancers",
       "provider"
     ]
   }
