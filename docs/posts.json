@@ -94,20 +94,6 @@
     ]
   },
   {
-    "slug": "how-to-choose-an-ai-agency-for-your-business",
-    "title": "How to Choose an AI Agency for Your Business",
-    "meta_description": "Learn how to choose an AI agency that fits your business goals, budget, and technical needs. Use these practical questions to compare providers and reduce hiring risk.",
-    "date": "2026-12-14",
-    "segment": "buyer",
-    "labels": [
-      "AI agency",
-      "AI services",
-      "AI consulting",
-      "AI project planning",
-      "buyer"
-    ]
-  },
-  {
     "slug": "how-to-win-ai-clients-without-cutting-prices",
     "title": "How to Win AI Clients Without Cutting Prices",
     "meta_description": "Learn how to get AI clients by sharpening your positioning, showing proof of results, and making your offer easier to buy\u2014without competing on price.",
@@ -175,6 +161,20 @@
       "service provider",
       "digital marketing",
       "provider"
+    ]
+  },
+  {
+    "slug": "how-to-choose-an-ai-agency-for-your-business",
+    "title": "How to Choose an AI Agency for Your Business",
+    "meta_description": "Learn how to choose an AI agency that fits your business goals, budget, and technical needs. Use these practical questions to compare providers and reduce hiring risk.",
+    "date": "2026-12-28",
+    "segment": "buyer",
+    "labels": [
+      "AI agency",
+      "AI services",
+      "AI consulting",
+      "AI project planning",
+      "buyer"
     ]
   }
 ]
