@@ -94,21 +94,6 @@
     ]
   },
   {
-    "slug": "how-to-win-ai-clients-without-cutting-prices",
-    "title": "How to Win AI Clients Without Cutting Prices",
-    "meta_description": "Learn how to get AI clients by sharpening your positioning, showing proof of results, and making your offer easier to buy\u2014without competing on price.",
-    "date": "2026-12-23",
-    "segment": "provider",
-    "labels": [
-      "AI clients",
-      "AI services",
-      "client acquisition",
-      "AI agencies",
-      "freelancers",
-      "provider"
-    ]
-  },
-  {
     "slug": "ai-automation-vs-hiring-which-is-right-for-your-business-growth",
     "title": "AI Automation vs Hiring: Which Is Right For Your Business Growth",
     "meta_description": "Compare AI automation vs hiring another employee to find the right path for your business growth and productivity needs.",
@@ -175,6 +160,21 @@
       "AI consulting",
       "AI project planning",
       "buyer"
+    ]
+  },
+  {
+    "slug": "how-to-win-ai-clients-without-cutting-prices",
+    "title": "How to Win AI Clients Without Cutting Prices",
+    "meta_description": "Learn how to get AI clients by sharpening your positioning, showing proof of results, and making your offer easier to buy\u2014without competing on price.",
+    "date": "2026-12-29",
+    "segment": "provider",
+    "labels": [
+      "AI clients",
+      "AI services",
+      "client acquisition",
+      "AI agencies",
+      "freelancers",
+      "provider"
     ]
   }
 ]
