@@ -122,19 +122,6 @@
     ]
   },
   {
-    "slug": "how-to-create-a-high-converting-ai-service-provider-profile",
-    "title": "How to Create a High-Converting AI Service Provider Profile",
-    "meta_description": "Learn how to create a high-converting AI service provider profile that attracts clients. Tips for agencies and freelancers to showcase expertise and win more projects.",
-    "date": "2026-12-27",
-    "segment": "provider",
-    "labels": [
-      "AI freelancing",
-      "service provider",
-      "digital marketing",
-      "provider"
-    ]
-  },
-  {
     "slug": "how-to-choose-an-ai-agency-for-your-business",
     "title": "How to Choose an AI Agency for Your Business",
     "meta_description": "Learn how to choose an AI agency that fits your business goals, budget, and technical needs. Use these practical questions to compare providers and reduce hiring risk.",
@@ -201,6 +188,19 @@
       "business strategy",
       "tech investment",
       "buyer"
+    ]
+  },
+  {
+    "slug": "how-to-create-a-high-converting-ai-service-provider-profile",
+    "title": "How to Create a High-Converting AI Service Provider Profile",
+    "meta_description": "Learn how to create a high-converting AI service provider profile that attracts clients. Tips for agencies and freelancers to showcase expertise and win more projects.",
+    "date": "2027-01-02",
+    "segment": "provider",
+    "labels": [
+      "AI freelancing",
+      "service provider",
+      "digital marketing",
+      "provider"
     ]
   }
 ]
